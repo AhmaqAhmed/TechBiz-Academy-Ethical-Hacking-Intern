@@ -46,7 +46,7 @@ A scan like this returns 15+ "VULNERABLE" lines, but they are not equally urgent
 
 | Room | Status |
 |------|--------|
-| Vulnerabilities 101 | Completed, 100% (Tasks 1–3 completed) |
+| Vulnerabilities 101 | Completed, 100% |
 
 ---
 
